@@ -1,0 +1,53 @@
+{
+  "both": {
+    "body": [
+      {
+        "url": "/sprites/marina/both/body/body.png"
+      }
+    ],
+    "bottom": [
+      {
+        "url": "/sprites/marina/both/bottom/bottom-1.png"
+      },
+      {
+        "url": "/sprites/marina/both/bottom/bottom-2.png"
+      },
+      {
+        "url": "/sprites/marina/both/bottom/bottom-3.png"
+      }
+    ],
+    "face": [
+      {
+        "url": "/sprites/marina/both/face/face-1.png"
+      },
+      {
+        "url": "/sprites/marina/both/face/face-2.png"
+      },
+      {
+        "url": "/sprites/marina/both/face/face-3.png"
+      }
+    ],
+    "hair": [
+      {
+        "url": "/sprites/marina/both/hair/hair-1.png"
+      },
+      {
+        "url": "/sprites/marina/both/hair/hair-2.png"
+      },
+      {
+        "url": "/sprites/marina/both/hair/hair-3.png"
+      }
+    ],
+    "outerwear": [
+      {
+        "url": "/sprites/marina/both/outerwear/outerwear-1.png"
+      },
+      {
+        "url": "/sprites/marina/both/outerwear/outerwear-2.png"
+      },
+      {
+        "url": "/sprites/marina/both/outerwear/outerwear-3.png"
+      }
+    ]
+  }
+}

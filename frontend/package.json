@@ -1,0 +1,22 @@
+{
+  "name": "charcraft",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "nuxt": "^3.13.0",
+    "nuxt-font-loader-strategy": "^1.1.10",
+    "vue": "latest",
+    "vue-router": "latest"
+  },
+  "devDependencies": {
+    "@types/vue": "^2.0.0"
+  }
+}

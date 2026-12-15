@@ -1,0 +1,5 @@
+export type IconVariant = 'book' | 'info' | 'account' | 'circlePlus'
+export type SectionVariant = 'background' | 'bottom' | 'hair' | 'outerwear' | 'shoes' | 'body_parts' | 'face' | 'accessories'
+                            | 'body' | 'wings' | 'horns' | 'tails'
+                            | 'eyes' | 'eyebrows' | 'nose' | 'mouth' | 'ears'
+                            | 'hats' | 'belts' | 'gloves' | 'neck'
